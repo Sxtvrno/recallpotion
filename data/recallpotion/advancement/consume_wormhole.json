@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "consume_wormhole": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": ["minecraft:potion"],
+          "components": {
+            "minecraft:custom_data": "{rp_wormhole:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "recallpotion:potion/wormhole/on_consume"
+  }
+}

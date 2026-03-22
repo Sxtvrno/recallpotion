@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "consume_recall": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": ["minecraft:potion"],
+          "components": {
+            "minecraft:custom_data": "{rp_recall:1b}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "recallpotion:potion/recall/on_consume"
+  }
+}

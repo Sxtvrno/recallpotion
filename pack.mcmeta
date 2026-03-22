@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Pociones de Terraria: Wormhole y Recall. Teletransportación avanzada.",
+    "pack_format": 48,
+    "supported_formats": [48, 49, 50, 51, 52, 53, 54, 55]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ABA", "CPC", "ACA"],
+  "key": {
+    "A": ["minecraft:lapis_lazuli"],
+    "B": ["minecraft:compass"],
+    "C": ["minecraft:nether_wart"],
+    "P": ["minecraft:potion"]
+  },
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "rp_recall": true
+      },
+      "minecraft:custom_name": {
+        "text": "Poción de Reaparición",
+        "color": "aqua",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:lore": [
+        {
+          "text": "Retorna al último punto guardado",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "(Solo Overworld)",
+          "color": "dark_aqua",
+          "italic": false
+        }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:potion_contents": {
+        "custom_color": 1908648,
+        "custom_effects": [
+          {
+            "id": "minecraft:blindness",
+            "amplifier": 0,
+            "duration": 30,
+            "show_particles": false
+          }
+        ]
+      }
+    }
+  }
+}
